@@ -1,0 +1,524 @@
+message_id,subject,message,actual,predicted,spam_probability,error_type
+17,re : lyondell citgo,"my latest understanding is the buyback will be in place through 12 / 31 / 99 .
+a new deal for 15 , 000 / day begins 1 / 1 / 00 and currently has no buyback
+provision .
+ken
+howard b camp
+12 / 16 / 99 12 : 27 pm
+to : gary w lamphier / hou / ect @ ect
+cc : kenneth seaman / hou / ect @ ect , kristen j hanson / hou / ect @ ect , tina
+valadez / hou / ect @ ect , howard b camp / hou / ect @ ect
+subject : lyondell citgo
+gary ,
+i have been notified that there is a possibility that the buyback was not
+effective for lyondell citgo . could you please inform me via cc mail what
+the status of the buyback is once you have reviewed it .
+hc",ham,spam,0.7975732856740397,false_positive
+30,january production estimate,"daren / carlos :
+i did not receive any more customer nominations . therefore , the attached
+file should not have changed from what was provided to carlos last week .
+please let me know if you have any questions ,
+thanks , scs x 33321
+- - - - - - - - - - - - - - - - - - - - - - forwarded by susan smith / hou / ect on 12 / 20 / 99 11 : 23 am
+- - - - - - - - - - - - - - - - - - - - - - - - - - -
+vance l taylor
+12 / 17 / 99 04 : 07 pm
+to : susan smith / hou / ect @ ect
+cc : melissa graves / hou / ect @ ect
+subject : january production estimate
+susan ,
+please see the attached file for january ' s production estimate . this is
+pretty much the final estimate except that i have calls in to costilla &
+walter ( superior ) . they both said that they would fax their nom once it was
+complete . hopefully this will be by monday . if not , all of the traders have
+reviewed the estimate and made their changes . i feel pretty confident that
+this is a good number . however , if your should receive any noms before
+monday at noon , please update the file and send it to carlos and daren .
+thanks and merry christmas to you and yours !
+vlt
+x 3 - 6353",ham,spam,0.8454693812262327,false_positive
+34,phillips petroleum,"i wanted to update you on those phillips deals that the counterparty is
+saying are booked wrong . i have left gary l . a voice mail , but i have a
+feeling i won ' t be hearing from him . so , we might not be getting an answer
+until next week on these deals . the deals are ; 131054 & 131048 .
+if i hear from gary i ' ll let you know . i ' m hoping that they are ok .
+julie",ham,spam,0.8156316419025622,false_positive
+44,23 rd noms,"- - - - - - - - - - - - - - - - - - - - - - forwarded by ami chokshi / corp / enron on 12 / 23 / 99 10 : 30
+am - - - - - - - - - - - - - - - - - - - - - - - - - - -
+royal _ b _ edmondson @ reliantenergy . com on 12 / 22 / 99 11 : 32 : 52 am
+to : ami chokshi / corp / enron @ enron
+cc :
+subject : 23 rd noms
+how could i ever be mad at someone so nice as you . . . . just real busy . . .
+( see attached file : hpldecl 999 . xls )
+- hpldecl 999 . xls",ham,spam,0.5806720688198183,false_positive
+116,marketing services / scheduling,"daren ,
+thinking about robert ' s little memo yesterday and along the lines of pulling
+the marketing ( sitara ) function back to your side of the fence i think a
+strong case could be made in favor of that idea .
+it is obvious that several people are involved in changing tickets , pathing ,
+nominating , and confirming the industrials . this dissipates the knowledge
+base and the responsibility factor . it is a "" who ' s on first "" issue .
+if the responsibility to ensure pricing , volume , and accomplishment of market
+intent is accurately depicted , and in sitara , is in your shop then the
+schedulers could concentrate on the accuracy and correctness of unify and
+pops . i ' m sure this would help volume management and client services
+immensely .
+as the skill level rises in this area you could then gradually feed more and
+more of the marketing function ( sitara ) to the scheduling group in the hopes
+they would then have a better understanding of the overhaul picture .
+i believe the current situation is too much , too fast , for scheduling to
+handle all at once . it has also created a situation where robert seems to
+think not only that he has all the segments mastered , but that he is the only
+person that should be involved in the industrials .
+i will support whatever direction you want to go on this issue , but if you
+and pat leave things the way they are please explain to both robert and pat
+that others may be involved in the industrial activity and that is quite
+alright .
+once again , thanks for listening .
+ken
+- attl . htm",ham,spam,0.6678089225540416,false_positive
+163,project hurricane / bridgeline status,"fyi .
+- - - - - - - - - - - - - - - - - - - - - - forwarded by brenda f herod / hou / ect on 01 / 20 / 2000
+02 : 48 pm - - - - - - - - - - - - - - - - - - - - - - - - - - -
+enron technology
+from : tommy j yanowski 01 / 20 / 2000 12 : 22 pm
+to : john tollefsen , arshak sarkissian , keith dziadek / hou / ees @ ees , scott
+mills , stephen schwarz , michael eiben / hou / ect @ ect , brenda herod , inja chun ,
+dave nommensen , brent a price / hou / ect @ ect , scotty gilbert , jim
+fussell / hou / ect @ ect , steve venturatos / hou / ect @ ect , connie sutton / hou / ect @ ect ,
+donna consemiu / hou / ect @ ect , antoine v pierre / hou / ect @ ect , mary solmonson ,
+susan harrison / hou / ect @ ect , edward de
+valcourt / enron _ development @ enron _ development , jim coffey / hou / ect @ ect , julie
+ferrara / hou / ect @ ect , romeo d ' souza / hou / ect @ ect , ,
+wrighcs @ texaco . com , robert d morgan / hou / ect @ ect , wanda curry , james
+mckay / hou / ect @ ect
+cc : harold bertram / hou / ect @ ect , philippe bibi , beth perlman , robert
+shiring / hou / ect @ ect , shonnie daniel / hou / ect @ ect , sally beck
+subject : project hurricane / bridgeline status
+here is a quick status and list of to do ' s related to setting up the new j . v .
+between enron & texaco which will be combining the lrc and bridgeline
+pipeline systems :
+summary : the lrc & bridgeline pipeline systems will be combined under the
+name of bridgeline llc . ownership in the jv will be split 60 % texaco & 40 %
+enron . bridgeline gas marketing llc will be the entity that will be trading
+on the pipelines under the new j . v . contracts and service agreements are in
+the process of being drafted .
+enron will be providing the trading and commercial operations systems to
+support this j . v . texaco will be providing the scada system . i understand
+that accounting is still being discussed . the trading , risk , & perhaps
+scheduling personnel for this jv will be initially relocated to the 21 st
+floor of the enron building and will eventually move to probably the 3 allen
+center once a more permanent spot can be built out . trading for the new jv
+will start in early february for march production .
+to do ' s :
+accounting : i ' ve asked jim coffey to set up two work orders to capture it
+transition and ongoing costs . texaco is also trying to set up a meeting next
+monday to step through the accounting flow so that we are all on the same
+page and make sure there is nothing that will fall through the cracks .
+pc ' s : jim fussell is in the process of ordering the pc ' s for this jv at my
+request . i will need the work order numbers to track these costs .
+networks : i ' m coordinating with arshak and his team to make sure that the
+voice and data networks are in place for eb 21 . once the more permanent spot
+is nailed down we will then need to do the same for that location . a
+combination of trader phones , lucent phones , stenfons and amtels have been
+requested .
+location on eb 21 : i ' m waiting on a call back from chris larson from
+facilities to find out what locations on 21 will be assigned to the new jv .
+currently half of the floor is empty but they are set up with high wall
+cubes . there may need to be some build out for the traders to low wall
+cubes . we can ' t set up the pc ' s , phones , amtels , etc until this is done .
+data conversion : i have requested from texaco the contract , deal and
+meter / facility information we will need to set up in our systems to begin
+trading for march production . it may be possible to get an electronic dump
+of this data from texaco if enron defines the data fields that we will need .
+we also need to set up the trading entities and portfolios . i will also need
+to know who will need to have access to this data so that we can set up the
+system security . i have received the names of the traders but i don ' t know
+who else will need access .
+interface between enron ' s unify pop ' s application and bridgeline ' s scada
+application : i ' ve asked dave nommensen from enron to get with carryn wright
+from texaco to begin the process of defining the interface between the two
+applications and estimate the time to build and implement the interface .
+there will also need to be a transition plan put in place where lrc ' s
+rtu ' s / efm is redirected to the bridgeline scada system . in the meantime
+there will be two scada systems and perhaps two gas controls until everything
+is merged into one . this will probably mean some manual interfaces between
+pop ' s and scada for confirmed noms and efm volumes until the transition is
+complete .
+scada communications : currently the lrc rtu ' s / efm communicate back to
+enron ' s scada system via leased lines . bridgelines rtu ' s communicate back to
+them via a microwave system . the new jv could save on communications costs
+by switching lrc ' s rtu communication to the microwave . perhaps this is best
+done as a part of the scada transition .
+accounting data needed by texaco for royalty purposes : this data needs to be
+better defined . i will follow up with john ledoux from texaco to get this
+process started .
+hourly volumes : bridgeline currently has one utility customer who may be
+billed on an hourly basis depending on the amount of swing . we need to talk
+through this process to see what enhancements may be needed . at least
+initially there will need to be some manual processes in place to support the
+billing for this one customer .
+please let me know if you ' d like to meet on any of these topics . i can have
+my assistant set up the meeting if needed . in the mean time i can be reached
+at 713 - 853 - 6858 . thanks ! - tommy",ham,spam,0.5614287715931672,false_positive
+231,increase volume into midcon,"- - - - - - - - - - - - - - - - - - - - - - forwarded by ami chokshi / corp / enron on 02 / 02 / 2000
+08 : 48 am - - - - - - - - - - - - - - - - - - - - - - - - - - -
+troy _ a _ benoit @ reliantenergy . com on 02 / 02 / 2000 08 : 12 : 54 am
+to : ami chokshi / corp / enron @ enron
+cc :
+subject : increase volume into midcon
+( see attached file : hpl - feb . xls )
+- hpl - feb . xls",ham,spam,0.5359011860917825,false_positive
+329,hgpl and kgpl - 3 rivers gas,"based on the conversation we had at the meeting last thursday , i am
+implementing the following changes to humble gas pipeline and king ranch gas
+plant . if you disagree or feel you had a different understanding than the
+items below , please be sure to call me asap .
+1 . input hplc purchase from hplr liquids at meter 8793 ( hpl / hgpl ) . remove
+the 3 rivers gas from the interconnect ticket and input on
+the purchase deal .
+2 . input hplc sale to hplr liquids at meters 9643 ( kgpl / hpl ) and 12
+( kgpl / hgpl ) . remove 3 rivers volumes from the interconnect tickets
+at these meters and input on the sales deals appropriately .
+3 . change swing parameters for the king ranch contracts to swing on cage
+ranch before swinging on 3 rivers gas . this will hopefully allow
+the sale for 3 rivers gas to remain at one meter as much as possible .
+i will hopefully have all of these changes made by the end of the day , and
+have all contracts repathed . it is my understanding that we are implementing
+these changes effective feb . lst .
+stella , this may or may not effect repathing of the hplc gas at meter 9643 ,
+based on the swing parameters that you have been using .
+thank you .",ham,spam,0.5013262502303164,false_positive
+365,nomination - hpl dleivery to eastrans - 3 / 1 / 2000,"this is to nominate 65 , 000 mmbtu / d for 3 / 1 from hpl to eastrans .
+7 , 000 mmbtu will come from fuels cotton valley .
+58 , 000 mmbtu will be delivered to pg & e .",ham,spam,0.825760668497638,false_positive
+687,re : hpl delivery meter 1520,"heidi - there should be a deal ticket in sitara for this sale to engage , but
+it looks as though 12 / 99 was the last month a deal was entered
+( if / hsc + 1 . 00 ) . george / craig - could you guys coordinate who should be rolling
+this deal or let us know if this gas should not be flowing ? heidi -
+historically we ' ve been charging $ . 60 / mm for this transport .
+enron north america corp .
+from : heidi withers 04 / 19 / 2000 10 : 27 am
+to : lauri a allen / hou / ect @ ect
+cc :
+subject : hpl delivery meter 1520
+i am finding flow out there on hpl 215 for meter 1520 ( tx city coastal
+states ) starting 4 / 1 / 00 ( actually , no volume was scheduled but looks like it
+has been allocated since march 1 ) . did you want a premium rate for this ?",ham,spam,0.8220449344920945,false_positive
+788,entex adjustments for 5 / 00,"hello everyone ,
+christine made the changes as requested . let me know if further action is
+needed .
+mve
+- - - - - - - - - - - - - - - - - - - - - - forwarded by michael eiben / hou / ect on 05 / 19 / 2000 04 : 46
+pm - - - - - - - - - - - - - - - - - - - - - - - - - - -
+enron north america corp .
+from : christine pham 05 / 19 / 2000 02 : 02 pm
+to : michael eiben / hou / ect @ ect
+cc :
+subject : entex adjustments for 5 / 00
+- - - - - - - - - - - - - - - - - - - - - - forwarded by christine pham / hou / ect on 05 / 19 / 2000
+02 : 01 pm - - - - - - - - - - - - - - - - - - - - - - - - - - -
+daren j farmer
+05 / 19 / 2000 11 : 42 am
+to : christine pham / hou / ect @ ect
+cc :
+subject : entex adjustments for 5 / 00
+christine ,
+attached is the entex file i mentioned in the voice mail this morning . we
+really need to have these adjustments made in pops today . please let me know
+if you can help with this . thanks .
+daren
+- - - - - - - - - - - - - - - - - - - - - - forwarded by daren j farmer / hou / ect on 05 / 19 / 2000
+11 : 40 am - - - - - - - - - - - - - - - - - - - - - - - - - - -
+enron north america corp .
+from : gary a hanks 05 / 18 / 2000 03 : 51 pm
+to : romeo d ' souza / hou / ect @ ect , daren j farmer / hou / ect @ ect , ami
+chokshi / corp / enron @ enron , pat clynes / corp / enron @ enron
+cc :
+subject : entex adjustments for 5 / 00
+i have reviewed the entex actuals and adjusted gas control ' s entex factor for
+the month of may . i have found that entex estimates have been overstated by
+approximately 10 . 0 mmcf / day .
+romeo :
+will you make sure the estimates that are in pops are corrected to reflect
+the new volumes . this should help reduce some of the ua 4 that daren and pat
+are trying to locate .
+the attached file has the changes that need to be made . please let everyone
+on this mailing list know once the changes have been made .
+if you have any questions please call me at 36449 .
+thanks
+gary h",ham,spam,0.5004651984737081,false_positive
+853,"hpl noms for june 01 , 2000","( see attached file : hplo 601 . xls )
+- hplo 601 . xls",ham,spam,0.6193512306270643,false_positive
+914,"hpl noms for june 08 , 2000 revision","disregard the first one sent ! !
+( see attached file : hplo 608 . xls )
+- hplo 608 . xls",ham,spam,0.8153459841573977,false_positive
+926,re : hoop it up,281 . 343 . 8233,ham,spam,0.7804075662542466,false_positive
+971,yates energy corp . - revised nomination,"daren ,
+yates energy has revised their nomination from 3 , 135 / d to 3 , 060 / d eff .
+6 / 15 / 00 at meter 6598 . the deal # is 138856 . do you want me to adjust ?
+bob",ham,spam,0.8323542409533553,false_positive
+1005,devon transition,"effective july 1 avails , beverly beaty will be enron ' s lead operations
+contact for devon production . please assemble all information and contact
+all personnel necessary to make the transition as smooth as possible .
+to eliminate unnecesary e - mails , please designate one main contact from each
+of your desks and a backup ( central desk , west desk and texas desk ) who can
+receive and distribute all nom changes and operational information to your
+desk ' s proper schedulers . if you have any questions , please let me know .
+thanks !",ham,spam,0.7090353057301,false_positive
+1135,meoh upset,"the meoh plant began having problems on june 30 . on july 3 , a flange fire on
+piping occurred . the piping could not be depressured and the plant was shut
+down . no eta for plant startup is available at this time . additional
+information will be forwarded when available .",ham,spam,0.9609936071930962,false_positive
+1189,out of the office during the week of july 17 th thru july 21 st,"i will be out of the office next week . during my absence , please contact
+bob cotten at extension 3 - 6101 .",ham,spam,0.8144069089812767,false_positive
+1230,2 nd interview schedule for liz bellamy,"attached please find the interview packet for the above - referenced person
+including resume . the interview will happen monday july 24 , 2000 . please
+print all three documents for your hard copies . if you have any questions ,
+or conflicts of schedule , please do not hesitate to contact me .
+sean grady
+58701",ham,spam,0.7165021249869525,false_positive
+1372,"revision # 1 - enron / hpl actuals for july 23 , 2000 10 . 000 / enron","ls hpl lsk ic 30 . 000 / enron
+corrected numbers :
+teco tap 45 . 000 / hpl iferc ; 10 . 000 / enron
+ls hpl lsk ic 30 . 000 / enron
+july 28 , 2000
+previous numbers :
+teco tap 10 . 000 / enron ; 61 . 250 / hpl iferc ; 8 . 750 / hpl gas
+daily
+ls hpl lsk ic 30 . 000 / enron
+corrected numbers :
+teco tap 10 . 000 / enron ; 66 . 250 / hpl iferc ; 3 . 750 / hpl gas
+daily
+ls hpl lsk ic 30 . 000 / enron",ham,spam,0.5398795946539772,false_positive
+1378,channel a / s line maintenance,"fyi
+this is a reduction in total capacity from 528 , 000 to 400 , 000 at station 809 .
+hpl has typically been running about 180 , 000 to 200 , 000 mmbtu through station
+809 in august . we can pull more gas off of the a - s line at swan lake to keep
+our throughput around the 175 , 000 .
+my original conversation with epfs was that the capacity would be limited to
+around 400 , 000 mmbtu total during the maintenance . station 809 will be down
+through the weekend and we will get a better picture of how much we can move
+without 809 running . i will visit with epfs on monday and see if we can get
+the volume bumped up ( to 400 , 000 ) and adjust on tuesday as necessary .
+if you have any questions please call . 36449 .
+gary h
+- - - - - - - - - - - - - - - - - - - - - - forwarded by gary a hanks / hou / ect on 08 / 11 / 2000 11 : 08
+am - - - - - - - - - - - - - - - - - - - - - - - - - - -
+"" weir , gordon r . "" on 08 / 11 / 2000 10 : 54 : 54 am
+to : "" ' gary hanks ' "" , "" young , robert w . ""
+, "" phillips , pat "" , "" schwarz ,
+blake "" , "" van matre , thomas ""
+cc : "" coffey , ryan k . "" , "" zimmer , harry i . ""
+, "" veloz , corina r . "" , "" barnes ,
+kent "" , "" quinn , david "" ,
+"" valenzuela , deborah ""
+subject : channel a / s line maintenance
+channel a / s line maintenance
+station 809 has scheduled maintenance on their lb solar centaur turbine for
+the three gas flow days of august 15 , 16 & 17 , 2000 . during this
+maintenance the 2 reciprocating engines will be operating . the estimated
+capacity through station 809 during this time is approximately 350 , 000
+mmbtu . both owners are entitled to 1 / 2 of this capacity ( 175 , 000 mmbtu ) &
+should schedule accordingly .
+contact me if you have any questions .
+gordon weir
+505 - 599 - 2118
+this email and any files transmitted with it from el paso
+energy corporation are confidential and intended solely
+for the use of the individual or entity to whom they are
+addressed . if you have received this email in error
+please notify the sender .
+",ham,spam,0.5013262502303164,false_positive
+1389,on call notes for weekend dated ; august 12 th thru 13 th,attached are the notes from this weekend .,ham,spam,0.9405482367154226,false_positive
+1457,spot or firm tickets,"vance ,
+the following nominations do not have deal tickets in sitara for september ,
+2000 activity . please advise whether the deals will be spot or firm . daren
+wants everything in sitara by 3 pm on monday , august 28 . thanks .
+bob
+source meter # sept nom
+ccgm , lp 9840 1 , 000
+cross - tex 5467 250
+cummins & walker unk 500
+dallas production 6789 12 , 519
+duke energy trading 6347 206
+eex operating 5999 11 , 632
+eog resources 4157 76
+hesco gathering 9624 100
+hesco gathering 9835 700
+ph exploration 6838 94
+pioneer exploration 2698 1 , 000
+pure resources 9830 500
+rio vista 6442 609
+samson lonestar 9845 2 , 886
+swift energy 2630 322
+tema oil & gas 4688 1
+tri - union develop . 2697 700
+whiting petroleum 6523 100",ham,spam,0.7975732856740397,false_positive
+1499,re : new sitara desk request _ ena - im cleburne _ gcp response,"hello scott ,
+your request is complete as follows :
+portfolio :
+cp / id 84078 ena - im cleburne
+cpr record :
+cp / id 84079 ena - im cleburne
+ba / id 84079
+rgds .
+samuel x 3 - 9890
+( gcp _ ena )
+from : scott mills 08 / 30 / 2000 08 : 27 am
+to : samuel schott / hou / ect @ ect , richard elwood / hou / ect @ ect , debbie r
+brackett / hou / ect @ ect , judy rose / hou / ect @ ect , vanessa
+schulte / corp / enron @ enron , david baumbach / hou / ect @ ect , daren j
+farmer / hou / ect @ ect , dave nommensen / hou / ect @ ect , donna greif / hou / ect @ ect ,
+shawna johnson / corp / enron @ enron , russ severson / hou / ect @ ect
+cc :
+subject : new sitara desk request
+this needs to be available in production by early afternoon . sorry for the
+short notice .
+srm ( x 33548 )",ham,spam,0.5003713508671223,false_positive
+1748,re : meter 9707,"i left vance a voice mail message yesterday but he was out sick . he called
+me back and said there shouldn ' t be any flow at meter 9707 and there wasn ' t a
+deal in place with united oil & minerals .
+bob
+- - - - - - - - - - - - - - - - - - - - - - forwarded by robert cotten / hou / ect on 10 / 03 / 2000 01 : 15
+pm - - - - - - - - - - - - - - - - - - - - - - - - - - -
+enron north america corp .
+from : robert cotten 10 / 03 / 2000 11 : 39 am
+to : vance l taylor / hou / ect @ ect
+cc : daren j farmer / hou / ect @ ect , aimee lannou / hou / ect @ ect
+subject : re : meter 9707
+vance ,
+did you find out anything about the purchase from united oil & minerals at
+meter 9707 ?
+bob
+- - - - - - - - - - - - - - - - - - - - - - forwarded by robert cotten / hou / ect on 10 / 03 / 2000 11 : 34
+am - - - - - - - - - - - - - - - - - - - - - - - - - - -
+aimee lannou 10 / 03 / 2000 11 : 26 am
+to : daren j farmer / hou / ect @ ect
+cc : robert cotten / hou / ect @ ect
+subject : re : meter 9707
+fyi - there is flow for 10 / 2 as well .
+al
+daren j farmer
+10 / 02 / 2000 02 : 23 pm
+to : aimee lannou / hou / ect @ ect
+cc : robert cotten / hou / ect @ ect
+subject : re : meter 9707
+i rolled this deal for day one in october only .
+bob - please check with vance on this deal . has it terminated or should it
+roll for october . i don ' t think that vance nom ' d anything .
+d
+aimee lannou 10 / 02 / 2000 10 : 49 am
+to : daren j farmer / hou / ect @ ect , robert cotten / hou / ect @ ect
+cc :
+subject : meter 9707
+daren - meter 9707 has flow for oct . 1 ( 1 . 459 mmbtu ) . deal # 125786 was used
+for sept . 2000 . could you please extend the deal or have a new one
+created ? thanks .
+al",spam,ham,0.46870811278104446,false_negative
+1914,natural gas nomination for 11 / 00,"enron methanol nominates the following natural gas requirements for the
+methanol plant for november 2000 :
+38 , 000 mmbtu per day
+egpfc nominates the following natural gas requirements for the mtbe plant at
+morgan ' s point for november 2000 :
+10 , 000 mmbtu per day",spam,ham,0.44139900786645736,false_negative
+1955,tenaska gas management agreement,"daren ,
+can you get me the specifics on the consumer price index as you all would
+like to see it referenced in the agreement . is there a specific publication
+that i can reference like i do for hsc proces in the first of the month
+inside ferc - - let me know",spam,ham,0.40654246923413534,false_negative
+1988,re : personal information needs to be updated,"is it possible that his first name show as "" j darren "" ? daren is his middle
+name and the name that everyone addresses him by .
+we would also be glad to submit the change in sap if the system will accept j
+darren as the first name .
+please advise .
+thanks for your help , hgm
+susan wimberley @ ect
+11 / 07 / 2000 02 : 12 pm
+to : hector mcloughlin / corp / enron @ enron
+cc : dfarmer @ enron . com @ enron
+subject : re : personal information needs to be updated
+please note that the name in pep has to mirror what is in the source system .
+currently there is not a field in pep for nicknames .
+enron capital & trade resources corp .
+from : hector mcloughlin @ enron 11 / 07 / 2000 01 : 48 pm
+to : dfarmer @ enron . com , susan wimberley / hou / ect @ ect
+cc :
+subject : re : personal information needs to be updated
+susan ,
+would you please take care of mr . farmer ' s request ? i am not able to change
+names .
+thanks for your help , hgm
+dfarmer @ enron . com on 11 / 07 / 2000 01 : 15 : 08 pm
+to : hector . mcloughlin @ enron . com
+cc :
+subject : personal information needs to be updated
+this message is from farmer , jerry d :
+my name should be changed from farmer , jerry d to farmer , j daren",spam,ham,0.24640073950884414,false_negative
+2087,re : apache deal 384247 10 / 00,"according to the contract brief i received , the 2 . 175 is a 1999 price . i
+believe my pricing is correct . bob or darren may be able your questions
+better .
+dave
+enron north america corp .
+from : megan parker @ enron 11 / 21 / 2000 03 : 27 pm
+to : david baumbach / hou / ect @ ect
+cc :
+subject : apache deal 384247 10 / 00
+i got an invoice for the gas we bought from apache for tenaska iv and they
+have a different price . for deal 384247 , we have a price of 2 . 285 and a
+demand fee of 0 . 457 for 25 , 000 / day . apache is billing us at 2 . 175 with no
+demand charge . can you verify this price for me and let me know which is
+correct ?
+thanks ,
+megan",spam,ham,0.46000679920969445,false_negative
+2105,ces - devon,"mary ,
+this is all the information that i have when ami first looked at all the ces
+information . it does not mention a processing agreement , but that does not
+mean that there isn ' t one .
+daren - do you know anything about a processing agreement for the devon gas
+at the gulf plains plant as it relates to the ces acquisition ?",spam,ham,0.2378761460067676,false_negative
+2123,"enron / hpl actuals for november 27 , 2000",teco tap 20 . 000 / enron ; 100 . 000 / hpl gas daily,spam,ham,0.4817912918765684,false_negative
+2160,hpl inter - company contracts,"steve :
+attached please find a schedule that shows all the active hpl inter - company
+contracts that are recorded in the global contract system . the dark shaded
+contracts are needed to perform hpl ' s daily / monthly activities . each of
+these have a comment .
+the lightly shaded contracts had activity in year 2000 , but will not be
+needed for future activities .
+the non - shaded contracts did not have any activity in year 2000 , and will
+not be needed for future activities .
+this schedule was compiled by using information provided by cheryl dudley ,
+rita wynne , daren farmer , & clem ' s expertise .
+if you have any questions , please feel free to call any or all of us .
+thanks , clem",spam,ham,0.440386667718091,false_negative
+2635,tenaska iv transport 10 / 00,"have you been able to work out these transport pricing differences for oct .
+2000 ? we have only been able to pay $ 4 , 000 . 00 of the $ 28 , 000 . 00 invoice .
+the pricing for nov . 2000 ( deal 452491 ) has problems too . we have $ 0 . 01 for
+11 / 3 at meter 20014804 and txu is billing us $ 0 . 10 at meter 25000200 and
+$ 0 . 02 at meter 20014903 for the entire month .
+i have also noticed that we are not accruing any transport for dec 2000
+forward . we have received the dec . 2000 invoice from txu , but we do not have
+a deal to pay them . we should be getting jan . 2001 next week . is there a
+deal for these months ?
+megan
+- - - - - - - - - - - - - - - - - - - - - - forwarded by megan parker / corp / enron on 02 / 26 / 2001
+12 : 28 pm - - - - - - - - - - - - - - - - - - - - - - - - - - -
+from : megan parker 01 / 05 / 2001 04 : 12 pm
+to : daren j farmer / hou / ect @ ect
+cc :
+subject : tenaska iv transport 10 / 00
+i took a look at the transport for txu lone star for tenaska iv for 10 / 00 .
+we mostly have price differences , but one deal needs some days added . let me
+know if you need copies of the invoices . the meters below are delivery
+meters . i wasn ' t sure what the receipt meters would be .
+deal 452491 , meter 20014903 need to add days 24 - 26 and 28 - 31
+need to check rate - we show $ 0 . 01 and we were billed $ 0 . 02
+deal 452491 , meter 25000200 need to check rate - we show $ 0 . 02 and we were
+billed $ 0 . 10
+deal 452475 , meter 25000200 need to check rate - we show prices from $ 0 . 005
+to $ 0 . 02
+and we were billed $ 0 . 11
+thanks ,
+megan",spam,ham,0.41291676198694055,false_negative
+2734,"hpl nom for march 16 , 2001","( see attached file : hplno 316 . xls )
+- hplno 316 . xls",spam,ham,0.40654246923413534,false_negative
