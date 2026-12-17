@@ -1,0 +1,243 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Enron Spam Classifier — Leakage-aware evaluation</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:1080px;margin:32px auto;padding:0 24px;line-height:1.55;color:#202938}
+h1,h2{color:#17365d}h2{margin-top:34px}table{border-collapse:collapse;width:100%;margin:14px 0}
+th,td{border:1px solid #d9e0e8;padding:8px;text-align:left}th{background:#eef3f8}
+img{border:1px solid #e2e8f0;margin:8px 0 18px}.note{background:#f3f6fa;padding:14px;border-left:4px solid #53799c}
+</style></head><body>
+<h1>Enron Spam Classifier</h1>
+<p><b>Evaluation protocol:</b> content-grouped train/test split and grouped cross-validation.</p>
+<h2>1. Dataset and cleaning</h2>
+<p>All counts, tables and figures below are generated from the same cleaned DataFrame in one run.</p>
+<p>Rows after cleaning: <b>33,716</b>.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rows_before_cleaning</th>
+      <th>duplicate_rows_removed</th>
+      <th>invalid_dates</th>
+      <th>missing_subjects_filled</th>
+      <th>empty_messages</th>
+      <th>long_message_outliers_flagged</th>
+      <th>rows_after_cleaning</th>
+      <th>missing_subjects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>33716</td>
+      <td>0</td>
+      <td>0</td>
+      <td>289</td>
+      <td>371</td>
+      <td>2907</td>
+      <td>33716</td>
+      <td>289</td>
+    </tr>
+  </tbody>
+</table>
+<h2>2. Duplicate-content audit</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rows_after_cleaning</th>
+      <th>unique_content_groups</th>
+      <th>duplicate_content_groups</th>
+      <th>rows_in_duplicate_groups</th>
+      <th>duplicate_rows_beyond_first</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>33716</td>
+      <td>30138</td>
+      <td>3366</td>
+      <td>6944</td>
+      <td>3578</td>
+    </tr>
+  </tbody>
+</table>
+<p>Identical normalized subject/body records are assigned to the same group. They are not allowed to cross the train/test boundary. Repeated records are retained for descriptive reporting, but grouped together during validation.</p>
+<h2>3. EDA</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>label</th>
+      <th>email_count</th>
+      <th>average_message_length</th>
+      <th>median_message_length</th>
+      <th>average_subject_length</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ham</td>
+      <td>16545</td>
+      <td>1676.2892</td>
+      <td>766.0000</td>
+      <td>31.1538</td>
+    </tr>
+    <tr>
+      <td>spam</td>
+      <td>17171</td>
+      <td>1271.8661</td>
+      <td>605.0000</td>
+      <td>37.8697</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Label distribution by year</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>label</th>
+      <th>year</th>
+      <th>ham</th>
+      <th>spam</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th></th>
+      <td>1999</td>
+      <td>136</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2000</td>
+      <td>6762</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2001</td>
+      <td>8375</td>
+      <td>45</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2002</td>
+      <td>1272</td>
+      <td>1330</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2003</td>
+      <td>0</td>
+      <td>109</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2004</td>
+      <td>0</td>
+      <td>6097</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>2005</td>
+      <td>0</td>
+      <td>9590</td>
+    </tr>
+  </tbody>
+</table>
+<section><h3>01 Class Balance</h3><img src="figures/01_class_balance.png" style="max-width:100%;height:auto"><p>Class proportions are calculated on the same cleaned dataset used throughout this report.</p></section><section><h3>02 Message Length Distribution</h3><img src="figures/02_message_length_distribution.png" style="max-width:100%;height:auto"><p>A log-scaled horizontal axis shows the long-tailed distribution without dropping long emails.</p></section><section><h3>03 Subject Length</h3><img src="figures/03_subject_length.png" style="max-width:100%;height:auto"><p>The boxplot compares the distributions of subject length by class.</p></section><section><h3>04 Words Spam Vs Ham</h3><img src="figures/04_words_spam_vs_ham.png" style="max-width:100%;height:auto"><p>Relative-frequency ratios show corpus-specific associations, not universal spam rules.</p></section><section><h3>05 Confusion Naive Bayes</h3><img src="figures/05_confusion_naive_bayes.png" style="max-width:100%;height:auto"><p>Rows are normalized by actual class; counts are shown in parentheses.</p></section><section><h3>05 Confusion Logistic Regression</h3><img src="figures/05_confusion_logistic_regression.png" style="max-width:100%;height:auto"><p>Rows are normalized by actual class; counts are shown in parentheses.</p></section><section><h3>06 Model Comparison</h3><img src="figures/06_model_comparison.png" style="max-width:100%;height:auto"><p>Metrics are calculated on the same grouped hold-out set.</p></section><section><h3>07 Yearly Label Distribution</h3><img src="figures/07_yearly_label_distribution.png" style="max-width:100%;height:auto"><p>The strong year-by-year label concentration is a dataset limitation and makes a naive chronological hold-out unsuitable for a balanced two-class evaluation.</p></section><section><h3>Roc Curve Comparison</h3><img src="figures/roc_curve_comparison.png" style="max-width:100%;height:auto"><p>ROC curves show the true-positive/false-positive trade-off across thresholds.</p></section><section><h3>Precision Recall Comparison</h3><img src="figures/precision_recall_comparison.png" style="max-width:100%;height:auto"><p>Precision–Recall curves show the precision/recall trade-off; the dashed line is test-set prevalence.</p></section>
+<div class="note"><b>Temporal validation warning:</b> labels are strongly concentrated in different years in this dataset. A chronological split can therefore produce periods with only one class, making a standard two-class spam evaluation unreliable. This dataset needs a more suitable time-overlapping sample for a defensible future-period test.</div>
+<h2>4. Validation design</h2>
+<p>Model sample=3,000 class-balanced records (up to 1,500 per class). StratifiedGroupKFold (one of five folds used as 20% hold-out); train=2,400 rows, test=600 rows; train content groups=2,378, test content groups=594; overlapping content groups=0. Train spam prevalence=50.0%; test spam prevalence=50.0%.</p>
+<p>TF-IDF and numeric scaling are inside each scikit-learn Pipeline. Group IDs are used only for splitting, never as predictive features.</p>
+<h2>5. Cross-validation results</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Model</th>
+      <th>accuracy_mean</th>
+      <th>accuracy_std</th>
+      <th>precision_mean</th>
+      <th>precision_std</th>
+      <th>recall_mean</th>
+      <th>recall_std</th>
+      <th>f1_mean</th>
+      <th>f1_std</th>
+      <th>roc_auc_mean</th>
+      <th>roc_auc_std</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Naive Bayes</td>
+      <td>0.9450</td>
+      <td>0.0100</td>
+      <td>0.9240</td>
+      <td>0.0154</td>
+      <td>0.9700</td>
+      <td>0.0100</td>
+      <td>0.9464</td>
+      <td>0.0095</td>
+      <td>0.9901</td>
+      <td>0.0038</td>
+    </tr>
+    <tr>
+      <td>Logistic Regression</td>
+      <td>0.9517</td>
+      <td>0.0202</td>
+      <td>0.9248</td>
+      <td>0.0189</td>
+      <td>0.9833</td>
+      <td>0.0208</td>
+      <td>0.9531</td>
+      <td>0.0196</td>
+      <td>0.9886</td>
+      <td>0.0054</td>
+    </tr>
+  </tbody>
+</table>
+<h2>6. Grouped hold-out test results</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Model</th>
+      <th>Accuracy</th>
+      <th>Balanced Accuracy</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>Specificity</th>
+      <th>F1-score</th>
+      <th>ROC-AUC</th>
+      <th>PR-AUC (AP)</th>
+      <th>MCC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Naive Bayes</td>
+      <td>0.9433</td>
+      <td>0.9433</td>
+      <td>0.9236</td>
+      <td>0.9667</td>
+      <td>0.9200</td>
+      <td>0.9446</td>
+      <td>0.9917</td>
+      <td>0.9917</td>
+      <td>0.8876</td>
+    </tr>
+    <tr>
+      <td>Logistic Regression</td>
+      <td>0.9583</td>
+      <td>0.9583</td>
+      <td>0.9283</td>
+      <td>0.9933</td>
+      <td>0.9233</td>
+      <td>0.9597</td>
+      <td>0.9926</td>
+      <td>0.9912</td>
+      <td>0.9189</td>
+    </tr>
+  </tbody>
+</table>
+<div class="note"><b>Highest hold-out F1:</b> Logistic Regression (0.9597). This is a dataset-specific result, not a guarantee of production performance.</div>
+<h2>7. Error analysis</h2>
+<p>False positives and false negatives are exported to <code>reports/error_analysis_*.csv</code> for manual inspection.</p>
+<h2>8. Limitations</h2>
+<ul><li>The data are historical Enron emails; external validation is needed before deployment.</li>
+<li>Content grouping prevents exact normalized subject/body duplicates from crossing folds, but does not detect all semantic near-duplicates or sender-level dependence.</li>
+<li>Grouped random hold-out does not fully simulate future deployment. A separate chronological evaluation is recommended.</li>
+<li>Metrics depend on the dataset's class prevalence and chosen decision threshold.</li></ul>
+<h2>9. Reproducibility</h2>
+<p>Run <code>python -m src.database</code>, then <code>python -m src.analysis</code>, then <code>python -m pytest -v</code> from the project root.</p>
+</body></html>
